@@ -1,0 +1,24 @@
+# Virtual environment
+env/
+venv/
+.venv/
+
+# Database (large file - don't upload)
+*.db
+supply_chain.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large data files (optional - keep if you want others to reproduce)
+# data/*.csv
